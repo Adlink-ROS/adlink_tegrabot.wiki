@@ -16,7 +16,7 @@ Please refer to the following wiki page:
 ## 中文使用教學
 歡迎各位使用凌華AI機器人 adlink_tegrabot 套件包。以下是中文版教學
 * [[安裝TensorFlow 所需的相關套件]]
-* [[TensorFlow 模型訓練]]
+* [[TensorFlow AI模型訓練]]
 * ROS(機器人作業系統)啟動設定
     1. 修改object_detect.launch內的 `<include file="$(find openni2_launch)/launch/openni2.launch"/>` 修改成自己的camera
     2. Execution: `roslaunch tensorflow_object_detector object_detect.launch`  
