@@ -95,9 +95,9 @@
     1. 在 _../models/research/object_detection_ 下新增資料夾 _/training_
     2. 在 _../training_ 目錄下新增 **_labelmap.pbtxt_** (在ROS中也會用到，[點此下載](https://github.com/Adlink-ROS/tensorflow_object_detector/blob/master/data/labels/labelmap.pbtxt) tegraBot 使用的版本)
 
-* 步驟7：新增 **_.config_** 檔
-    到 _../object_detection/samples/configs_ 目錄下將 ssd_mobilenet_v1_pets.config 文件複製到 _../object_detection/training_ 資料夾內。
-    修改 **_.config_** 文件：修改偵測種類數量，並換掉文件中所有以`PATH_TO_BE_CONFIGURED`開頭的路徑 (指向**_labelmap.pbtxt_**所在目錄)。
+* 步驟7：新增模型設定檔  
+    1. 到 _../object_detection/samples/configs_ 目錄下將 ssd_mobilenet_v1_pets.config 文件複製到 _../object_detection/training_ 資料夾內。
+    2. 修改 **_.config_** 文件：修改偵測種類數量，並換掉文件中所有以`PATH_TO_BE_CONFIGURED`開頭的路徑 (指向**_labelmap.pbtxt_**所在目錄)。
 
 ### AI模型訓練
 * 執行python： `python train.py --logtostderr --train_dir=training/ --pipeline_config_path=training/ssd_mobilenet_v1_pets.config` 
