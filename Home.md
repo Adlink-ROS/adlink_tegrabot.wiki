@@ -1,5 +1,5 @@
 Welcome to the adlink_tegrabot wiki!
-This is a more detailed tutorial about how to train your TensorFlow AI so it can recognize clothes.
+This is a more detailed tutorial about how to train your own TensorFlow AI so it can recognize clothes.
 
 ## Steps
 Please refer to the following wiki page:
