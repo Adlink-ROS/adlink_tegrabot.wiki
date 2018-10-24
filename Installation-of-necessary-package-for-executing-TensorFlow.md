@@ -1,4 +1,3 @@
-# Installation of necessary package for executing TensorFlow
 Required installations:
 * ROS kinetic
 * [CUDA 8.0](#CUDA-80)
