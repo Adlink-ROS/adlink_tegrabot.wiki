@@ -19,7 +19,7 @@
     sudo mv protoc3/bin/* /usr/local/bin/  	
     sudo mv protoc3/include/* /usr/local/include/
     ```
-2. 由於 Tensorflow 目標偵測的程式介面使用 Protobufs 來設定模型和訓練參數。所以在使用框架之前，我們必須手動編譯Protobuf庫。首先移動到目錄 _tensorflow/models/research/_ ，並執行以下指令：
+2. 由於 Tensorflow 目標偵測的程式介面使用 Protobufs 來設定模型和訓練參數。所以在設定AI模型結構之前，我們須先手動編譯 Protobuf。移動到目錄 _tensorflow/models/research/_ ，並執行以下指令：
 
     ```
     # From tensorflow/models/research/
