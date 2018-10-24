@@ -15,13 +15,13 @@
 ### Protobuf 資料結構協定套件
 1. 自行下載 **_protoc-3.3.0-linux-x86_64.zip_** 後解壓縮，並將內部 _/bin_ 以及 _/include_ 目錄下的東西移動到指定地點
 
-    ```
+    ```shell
     sudo mv protoc3/bin/* /usr/local/bin/  	
     sudo mv protoc3/include/* /usr/local/include/
     ```
 2. 由於 Tensorflow 目標偵測的程式介面使用 Protobufs 來設定模型和訓練參數。所以在設定AI模型結構之前，我們須先手動編譯 Protobuf。移動到目錄 _tensorflow/models/research/_ ，並執行以下指令：
 
-    ```
+    ```shell
     # From tensorflow/models/research/
     protoc object_detection/protos/*.proto --python_out=.
     ```
@@ -29,7 +29,7 @@
 3. 設定python使用之環境變數
     環境變數`PYTHONPATH`應該要包含_tensorflow/models_ 、 _tensorflow/models/research_ 以及其下的 _slim_ 目錄。我們首先切換到 _tensorflow/models/research/_ 目錄，定執行以下指令：
 
-    ```
+    ```shell
     # From tensorflow/models/research/
     export PYTHONPATH=$PYTHONPATH:`pwd`:`pwd`/slim
     ```
@@ -45,18 +45,18 @@
     1. `git clone https://github.com/tzutalin/labelImg`
     2. Python 2 + Qt4版
 
-        ```
+        ```shell
         sudo apt-get install pyqt4-dev-tools 
         ```
     3. 建譯
     
-        ```
+        ```shell
         cd labelImg
         make qt4py2
         ```
     4. 標註軟體執行
     
-        ```
+        ```shell
         python labelImg.py
         ```
 
@@ -72,7 +72,7 @@
     1. 修改之前在參考網站下載的 **_generate_tfrecord.py_** ，根據自行定義的標籤定義流水號。以下是凌華 tegraBot 上面訓練的標籤
     注意，之後產生 **_labelmap.pbtxt_** 檔時，要使用相同的編號分配。
 
-        ```
+        ```python
         def class_text_to_int(row_label):
             if row_label == 'shirts':
                 return 1
@@ -87,7 +87,7 @@
         ```
     2. 在 _/models/research/object_detection_ 目錄下執行轉檔程式
 
-        ```
+        ```shell
         python generate_tfrecord.py --csv_input=images/train_labels.csv –image_dir=images/train --output_path=train.record 
         python generate_tfrecord.py --csv_input=images/test_labels.csv –image_dir=images/test--output_path=test.record
         ```
@@ -112,7 +112,7 @@
 * 訓練成果檢測
     1. 訓練完成後，將 _../inference_graph_ 目錄複製到ROS工作區，tensorflow_object_detector 節點中的 _../models_ 下； **_labelmap.pbtxt_** 複製到節點中 _../labels_ 目錄下。
     2. 修改 **../script/_detect_ros.py_** 中的檔案指向 ([tegraBot的範例](https://github.com/Adlink-ROS/tensorflow_object_detector/blob/master/scripts/detect_ros.py))
-        ```
+        ```python
         MODEL_NAME =  'inference_graph_200000'
         ...
         LABEL_NAME = 'labelmap.pbtxt'
