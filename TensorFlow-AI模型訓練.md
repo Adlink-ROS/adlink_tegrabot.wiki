@@ -103,7 +103,7 @@
 * 執行python： `python train.py --logtostderr --train_dir=training/ --pipeline_config_path=training/ssd_mobilenet_v1_pets.config` 
     如果設定都正確會看到以下圖示，表示開始訓練。
 
-* 訓練遞迴過程中，每一個最佳化整步數的階段，類神經網路都會把當下的網路模型儲存成 **_model.ckpt-XXXX**_ 暫存檔。
+* 訓練遞迴過程中，每一個最佳化整步數的階段，類神經網路都會把當下的網路模型儲存成 **_model.ckpt-XXXX_** 暫存檔。
 
 * 如果滿意節至目前為止的步數，則最後一步是生成「網絡凝態介面」(frozen inference graph)，副檔名以 .pb 表示。
     到 _../object_detection_ 目錄下執行下述指令。其中 `model.ckpt-XXXX` 的 「XXXX」 應替換為 _../training_ 目錄中編號(步數)最大的.ckpt文件。
