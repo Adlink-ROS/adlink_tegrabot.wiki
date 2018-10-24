@@ -92,7 +92,7 @@
         python generate_tfrecord.py --csv_input=images/test_labels.csv –image_dir=images/test--output_path=test.record
         ```
 * 步驟6: 產生 labelmap 文件
-    1. 在 _../models/research/object_detection_ 下新增資料夾 _/training_ )
+    1. 在 _../models/research/object_detection_ 下新增資料夾 _/training_
     2. 在 _../training_ 目錄下新增 **_labelmap.pbtxt_** (在ROS中也會用到，[點此下載](https://github.com/Adlink-ROS/tensorflow_object_detector/blob/master/data/labels/labelmap.pbtxt) tegraBot 使用的版本)
 
 * 步驟7：新增 **_.config_** 檔
