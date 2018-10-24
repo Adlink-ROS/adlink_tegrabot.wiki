@@ -13,7 +13,7 @@
 3. **注意** 教學網站 Other dependencies 中的 Protobuf-compiler 指令不要下載。下載後版本過低，後面編譯會有問題，需要手動去下載protoc-3.3.0版(見下一步驟)。
 
 ### Protobuf 資料結構協定套件
-1. 自行下載 **_protoc-3.3.0-linux-x86_64.zip_** 後解壓縮，並將內部_bin_以及_include_目錄下的東西移動到指定地點
+1. 自行下載 **_protoc-3.3.0-linux-x86_64.zip_** 後解壓縮，並將內部 _/bin_ 以及 _/include_ 目錄下的東西移動到指定地點
 
     ```
     sudo mv protoc3/bin/* /usr/local/bin/  	
