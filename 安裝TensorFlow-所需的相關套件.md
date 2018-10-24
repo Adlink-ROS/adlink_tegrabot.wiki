@@ -1,4 +1,3 @@
-# 安裝TensorFlow 所需的相關套件
 必要的軟體：
 * ROS kinetic
 * [CUDA 8.0](#CUDA-80)
